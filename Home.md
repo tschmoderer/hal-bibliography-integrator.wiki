@@ -13,7 +13,7 @@ This repository contains a JavaScript module that simplifies the integration of 
 </script>
 ```
 
-# List of supported HAL publication types <a name="typelist"></a>
+# Supported HAL publication types <a name="typelist"></a>
 
 The table below provides the keywords to use in the typeList key to retrieve the full list of publications of a given type. The last column indicates whether the type is supported by the JavaScript module:
 
