@@ -6,7 +6,7 @@ The **wordcloud** plugin allows you to integrate a keyword cloud associated with
 <style>
 ```
 
-![wordcloud-light](./.github/img/plugins/wordcloud/wordcloud-light.png)
+![wordcloud-light](https://github.com/tschmoderer/hal-bibliography-integrator/blob/15038cde7345d0bf0cb3a94ded936433bffeff86/.github/img/plugins/wordcloud/wordcloud-light.png)
 
 To integrate the author's keyword cloud into your page, follow these steps:
 
