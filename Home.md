@@ -1,6 +1,6 @@
 This repository contains a JavaScript module that simplifies the integration of an author's **HAL bibliography** into a website. The code uses the [HAL API](https://api.archives-ouvertes.fr/docs) to retrieve data and displays it in a style similar to the [HAL CV](https://cv.hal.science/). The package also provides several plugins to enhance the displayed information.
 
-# Configure the plugin
+# Configure the module
 
 ```html
 <script type="text/javascript">
