@@ -62,3 +62,5 @@ To integrate a HAL bibliography into a website, you will need the researcher's H
    ```html
    <script type="text/javascript" src="./path/to/hal.js"></script>
    ```
+
+![result](https://github.com/tschmoderer/hal-bibliography-integrator/blob/15038cde7345d0bf0cb3a94ded936433bffeff86/.github/img/result.png)
