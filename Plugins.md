@@ -10,9 +10,3 @@ This package provides plugins to extend the module’s functionality. Plugin exe
     }
 </script>
 ```
-
-# Keyword cloud
-
-# Article metrics
-
-# Bibliometric charts
