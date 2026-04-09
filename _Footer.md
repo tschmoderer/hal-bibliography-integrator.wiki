@@ -1,0 +1,1 @@
+&copy; 2026 Timothée Schmoderer. All rights reserved.
