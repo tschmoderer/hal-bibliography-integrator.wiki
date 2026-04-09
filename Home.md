@@ -65,3 +65,7 @@ The table below provides the keywords to use in the typeList key to retrieve the
 | REPORT_RETABINT | ? | ? | :x: |  |
 | MANUAL | ? | ? | :x: |  |
 | DOUV | ? | ? | :x: |  |
+
+# Limitations
+
+- Only one publication section per page is supported when the *hal.js* script is loaded.
