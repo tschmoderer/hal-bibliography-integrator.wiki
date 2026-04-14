@@ -20,10 +20,10 @@ To enable the plugin, follow these steps:
 ```html
 <link rel="stylesheet" href="./path/to/hal-charts.css">
 ```
-4. Configure the plugin via `hal_integrator_config`. The minimal configuration does not require any key:
+4. Configure the plugin via `hal_bibliography_integrator_conf`. The minimal configuration does not require any key:
 ```html
 <script type="text/javascript">
-const hal_integrator_config = {
+const hal_bibliography_integrator_conf = {
     // ...
     "plugins": {
         "charts": {}
@@ -44,7 +44,7 @@ All options are optional.
 
 ```html
 <script type="text/javascript">
-const hal_integrator_config = {
+const hal_bibliography_integrator_conf = {
     // ...
     "plugins": {
         "charts": {

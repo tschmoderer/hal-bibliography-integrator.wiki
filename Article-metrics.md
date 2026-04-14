@@ -15,7 +15,7 @@ To enable the plugin, follow these steps:
 3. To retrieve information from [scopus](https://www.scopus.com/sources) (to obtain the journal’s CiteScore), obtain an API key from this [link](https://dev.elsevier.com/) and configure the plugin using the variable:
 ```html
 <script type="text/javascript">
-const hal_integrator_config = {
+const hal_bibliography_integrator_conf = {
     ...
     "plugins": {
         "artscore": {

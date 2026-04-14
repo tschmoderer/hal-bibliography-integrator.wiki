@@ -1,17 +1,45 @@
 This repository contains a JavaScript module that simplifies the integration of an author's **HAL bibliography** into a website. The code uses the [HAL API](https://api.archives-ouvertes.fr/docs) to retrieve data and displays it in a style similar to the [HAL CV](https://cv.hal.science/). The package also provides several plugins to enhance the displayed information.
 
 # Configure the module
+The module is configured through a single global JavaScript object:
+
+```javascript
+const hal_bibliography_integrator_conf = { ... };
+```
+
+This object controls what data is fetched from HAL, how it is displayed, and the plugins' behavior.
 
 ```html
 <script type="text/javascript">
-    const hal_integrator_config = {
-        ...
-        "plugins": {
-            "plugin-name": {},
-        }
-    }
+    const hal_bibliography_integrator_conf = {
+        id: "idHal",  
+        typeList: [
+            "THESE",
+            "ART",
+            "PROCEEDINGS",
+            "UNDEFINED",
+            "COMM"
+        ],
+        doit: true,
+        debug: false,
+        onLoad: "expanded",
+        plugins: {},
+    };
 </script>
 ```
+
+## Options 
+* `id` (**string**, *required*): HAL author identifier used to fetch publications.
+* `typeList` (**array of strings**, *required*): Defines which document types should be included in the output. Available values are described in the table [below](#typelist)
+* `doit` (**boolean**, *optional*): Controls whether the module executes automatically.
+    - true → the module fetches and renders data immediately on load
+    - false → prevents automatic execution
+* `debug` (**boolean**, *optional*): Enables verbose logging in the browser console.
+* `onLoad` (**string**, *optional*): Defines the default UI state of publication sections when rendered. Accepted values:
+    - `expanded` → all sections are open by default
+    - `collapsed` → all sections are closed by default
+* `plugins` (**object**, *optional*): Configure module's plugins. See their specific [documentation](https://github.com/tschmoderer/hal-bibliography-integrator/wiki/Plugins).
+
 
 # Supported HAL publication types <a name="typelist"></a>
 
@@ -68,4 +96,4 @@ The table below provides the keywords to use in the typeList key to retrieve the
 
 # Limitations
 
-- Only one publication section per page is supported when the *hal.js* script is loaded.
+- Only one publication section per page is supported by the hal bibliography integrator module.
