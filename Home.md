@@ -9,31 +9,29 @@ const hal_bibliography_integrator_conf = { ... };
 
 This object controls what data is fetched from HAL, how it is displayed, and the plugins' behavior.
 
-```html
-<script type="text/javascript">
-    const hal_bibliography_integrator_conf = {
-        id: "idHal",  
-        typeList: [
-            "THESE",
-            "ART",
-            "PROCEEDINGS",
-            "UNDEFINED",
-            "COMM"
-        ],
-        doit: true,
-        debug: false,
-        onLoad: "expanded",
-        plugins: {},
-    };
-</script>
+```javascript
+const hal_bibliography_integrator_conf = {
+    id: "idHal",  
+    typeList: [
+        "THESE",
+        "ART",
+        "PROCEEDINGS",
+        "UNDEFINED",
+        "COMM"
+    ],
+    doit: true,
+    debug: false,
+    onLoad: "expanded",
+    plugins: {},
+};
 ```
 
 ## Options 
 * `id` (**string**, *required*): HAL author identifier used to fetch publications.
 * `typeList` (**array of strings**, *required*): Defines which document types should be included in the output. Available values are described in the table [below](#typelist)
 * `doit` (**boolean**, *optional*): Controls whether the module executes automatically.
-    - true → the module fetches and renders data immediately on load
-    - false → prevents automatic execution
+    - `true` → the module fetches and renders data immediately on load
+    - `false` → prevents automatic execution
 * `debug` (**boolean**, *optional*): Enables verbose logging in the browser console.
 * `onLoad` (**string**, *optional*): Defines the default UI state of publication sections when rendered. Accepted values:
     - `expanded` → all sections are open by default
